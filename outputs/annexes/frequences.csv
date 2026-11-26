@@ -1,0 +1,108 @@
+﻿variable,modalite,n,pourcentage,n_repondants
+age,35 à 44 ans,32,30.8,104
+age,25 à 34 ans,31,29.8,104
+age,45 à 54 ans,22,21.2,104
+age,55 à 64 ans,11,10.6,104
+age,18 à 24 ans,7,6.7,104
+age,65 ans et +,1,1.0,104
+age_groupe,18-34 ans,38,36.5,104
+age_groupe,45 ans et +,34,32.7,104
+age_groupe,35-44 ans,32,30.8,104
+alcool,Moins d'une fois par semaine,41,39.4,104
+alcool,Jamais,36,34.6,104
+alcool,1 à 2 fois par semaine,21,20.2,104
+alcool,3 à 4 fois par semaine,5,4.8,104
+alcool,5 fois ou plus par semaine,1,1.0,104
+alimentation,Moyenne,63,60.6,104
+alimentation,Bonne,27,26.0,104
+alimentation,Mauvaise,11,10.6,104
+alimentation,Excellente,2,1.9,104
+alimentation,Très mauvaise,1,1.0,104
+ancienneté,11 à 20 ans,25,24.3,103
+ancienneté,20 ans ou plus,24,23.3,103
+ancienneté,3 à 5 ans,20,19.4,103
+ancienneté,6 à 10 ans,16,15.5,103
+ancienneté,1 à 2 ans,11,10.7,103
+ancienneté,Moins d'un an,7,6.8,103
+café,1,35,33.7,104
+café,0,29,27.9,104
+café,2,25,24.0,104
+café,4 ou plus,8,7.7,104
+café,3,7,6.7,104
+changement_domaine,Non,55,53.4,103
+changement_domaine,Je ne sais pas,28,27.2,103
+changement_domaine,Oui,20,19.4,103
+domaine_travail_groupe,Administration / Gestion / Finance,35,34.0,103
+domaine_travail_groupe,Autre,22,21.4,103
+domaine_travail_groupe,Santé,12,11.7,103
+domaine_travail_groupe,Vente / Service à la clientèle,10,9.7,103
+domaine_travail_groupe,Technologie / informatique,9,8.7,103
+domaine_travail_groupe,Éducation,8,7.8,103
+domaine_travail_groupe,Sciences humaines / sociales,7,6.8,103
+domaine_étude_groupe,Administration / Gestion,36,35.0,103
+domaine_étude_groupe,Autre,32,31.1,103
+domaine_étude_groupe,Santé,11,10.7,103
+domaine_étude_groupe,Éducation,9,8.7,103
+domaine_étude_groupe,Technologie / informatique,8,7.8,103
+domaine_étude_groupe,Sans études postsecondaires,7,6.8,103
+déplacement,Moins de 30 minutes,32,30.8,104
+déplacement,Entre 30 minutes et 60 minutes,30,28.8,104
+déplacement,Aucun,27,26.0,104
+déplacement,Entre 1 heure et 2 heures,11,10.6,104
+déplacement,2 heures et plus,4,3.8,104
+désire_promotion,Oui,62,60.2,103
+désire_promotion,Non,30,29.1,103
+désire_promotion,Je ne sais pas,11,10.7,103
+mode_travail,Présentiel,51,49.0,104
+mode_travail,Hybride,28,26.9,104
+mode_travail,Télétravail,25,24.0,104
+restaurant,1 fois par semaine,52,50.0,104
+restaurant,2 à 3 fois par semaine,28,26.9,104
+restaurant,Aucune fois,19,18.3,104
+restaurant,4 à 5 fois par semaine,5,4.8,104
+rester_dans_secteur,Oui (autre rôle),47,58.8,80
+rester_dans_secteur,Je ne sais pas,21,26.2,80
+rester_dans_secteur,Non (changer de secteur),12,15.0,80
+scolarité,Universitaire 1er cycle,30,28.8,104
+scolarité,Cégep,23,22.1,104
+scolarité,DEP,17,16.3,104
+scolarité,Secondaire,14,13.5,104
+scolarité,Universitaire 2ème cycle,8,7.7,104
+scolarité,Autre,8,7.7,104
+scolarité,Universitaire 3ème cycle,4,3.8,104
+scolarité_groupe,Universitaire,42,40.4,104
+scolarité_groupe,Secondaire / DEP,31,29.8,104
+scolarité_groupe,Cégep,23,22.1,104
+scolarité_groupe,Autre,8,7.7,104
+social,Entre 1 heure et 4 heures,69,66.3,104
+social,Aucune,19,18.3,104
+social,Entre 5 heures et 9 heures,14,13.5,104
+social,10 heures ou plus,2,1.9,104
+sommeil,7 heures,47,45.2,104
+sommeil,8 heures,28,26.9,104
+sommeil,6 heures,19,18.3,104
+sommeil,9 heures et +,5,4.8,104
+sommeil,5 heures ou moins,5,4.8,104
+sport,"Aucune, je ne fais pas de sport",28,26.9,104
+sport,Moins d'une heure par semaine,22,21.2,104
+sport,Entre 1 heure et 2 heures,20,19.2,104
+sport,Entre 2 heures et 3 heures,15,14.4,104
+sport,Entre 3 heures et 4 heures,11,10.6,104
+sport,5 heures ou plus,8,7.7,104
+transport_groupe,Véhicule personnel,75,72.1,104
+transport_groupe,Aucun déplacement,18,17.3,104
+transport_groupe,"Alternatif (commun, covoiturage, vélo)",11,10.6,104
+travail_lié_au_domaine_étude,"Oui, directement",47,45.6,103
+travail_lié_au_domaine_étude,Non,26,25.2,103
+travail_lié_au_domaine_étude,"Oui, partiellement",23,22.3,103
+travail_lié_au_domaine_étude,Je n'ai pas de formation spécialisée,7,6.8,103
+épanouissement,4,44,42.7,103
+épanouissement,3,31,30.1,103
+épanouissement,5,12,11.7,103
+épanouissement,2,11,10.7,103
+épanouissement,1,5,4.9,103
+équilibre,4,39,37.5,104
+équilibre,3,35,33.7,104
+équilibre,5,18,17.3,104
+équilibre,2,10,9.6,104
+équilibre,1,2,1.9,104

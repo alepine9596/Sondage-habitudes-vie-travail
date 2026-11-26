@@ -1,0 +1,16 @@
+﻿type,variable,detail,n
+faute de frappe corrigée,ancienneté,« mois d'un an » -> « moins d'un an »,7
+réponse non ordonnable -> manquante dans l'échelle,scolarité,autre,8
+réponse non ordonnable -> manquante dans l'échelle,travail_lié_au_domaine_étude,je n'ai pas de formation spécialisée,7
+incohérence,jours_bureau,répondu alors que le mode de travail n'est pas « Hybride »,8
+incohérence,rester_dans_secteur,répondu alors que la promotion n'est pas « Oui » (question conditionnelle),18
+lignes identiques,(toutes),doublons exacts (hors horodatage),1
+valeur manquante,jours_bureau,65 % des réponses,68
+valeur manquante,épanouissement,1 % des réponses,1
+valeur manquante,désire_promotion,1 % des réponses,1
+valeur manquante,rester_dans_secteur,23 % des réponses,24
+valeur manquante,changement_domaine,1 % des réponses,1
+valeur manquante,travail_lié_au_domaine_étude,1 % des réponses,1
+valeur manquante,domaine_étude,1 % des réponses,1
+valeur manquante,domaine_travail,1 % des réponses,1
+valeur manquante,ancienneté,1 % des réponses,1
