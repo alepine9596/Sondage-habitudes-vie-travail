@@ -4,7 +4,7 @@ Analyse en Python à partir de données recueillit à partir d'un sondage Google
 
 Au total, 104 personnes ont répondues au sondage. Le sondage a été publié sur différents réseaux sociaux tel que linkedin, Facebook, Instagram et Discord. 
 
-** Question centrale: Qu'est-ce qui est lié à l'épanouissement au travail ? ** 
+**Question centrale: Qu'est-ce qui est lié à l'épanouissement au travail ?** 
 
 ## Ce que l'analyse démontre 
 
